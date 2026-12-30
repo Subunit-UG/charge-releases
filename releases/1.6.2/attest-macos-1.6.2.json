@@ -1,0 +1,20 @@
+{
+  "product": "charge",
+  "version": "1.6.2",
+  "platform": "macos",
+  "notarized": true,
+  "timestamp": "2026-12-30T04:04:31.337854Z",
+  "assets": [
+    {
+      "name": "Subunit-Charge-1.6.2-arm64.dmg",
+      "size": 5958049,
+      "sha256": "57a2f8ec5f4b1fc272805915f6d92af4ccc8c00d666c82f60f8a0bfb1efd2f60",
+      "notarized": true,
+      "verification": {
+        "stapler": true,
+        "spctl": true,
+        "notarized": true
+      }
+    }
+  ]
+}
